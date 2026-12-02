@@ -901,3 +901,19 @@ button.ag-day.is-today { border-color: var(--teal-600); }
 .hero-chip svg { width: 16px; height: 16px; }
 /* Frase de la profesional destacada en serif */
 .pro-card.is-featured .pro-quote { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: clamp(1.35rem, 1.1rem + .8vw, 1.7rem); line-height: 1.35; color: var(--ink); }
+/* Foto nueva del consultorio (fase B) */
+.hero-card {
+  background:
+    radial-gradient(62% 55% at 50% 47%, rgba(6, 34, 46, .7), rgba(6, 34, 46, .42) 60%, rgba(6, 34, 46, .22) 100%),
+    linear-gradient(180deg, rgba(6, 28, 38, .18) 0%, rgba(6, 28, 38, 0) 40%, rgba(6, 28, 38, .5) 100%),
+    url("../img/consultorio-calma.webp") center 55% / cover no-repeat,
+    var(--teal-900);
+}
+@media (max-width: 699px) {
+  .hero-card {
+    background:
+      linear-gradient(180deg, rgba(6, 34, 46, .62) 0%, rgba(6, 34, 46, .55) 55%, rgba(6, 34, 46, .72) 100%),
+      url("../img/consultorio-calma-movil.webp") center 70% / cover no-repeat,
+      var(--teal-900);
+  }
+}
