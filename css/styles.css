@@ -881,3 +881,23 @@ button.ag-day.is-today { border-color: var(--teal-600); }
 .pro-body h3 a { display: inline-flex; align-items: center; min-height: 44px; }
 .site-footer ul a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0; }
 .site-footer ul { gap: 0; }
+
+/* ==========================================================================
+   Calma premium (dic. 2026): serif editorial en cursiva y portada más limpia
+   ========================================================================== */
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-italic.woff2") format("woff2"); font-style: italic; font-weight: 400; font-display: swap; }
+.hero-card {
+  background:
+    linear-gradient(180deg, rgba(6, 28, 38, .62) 0%, rgba(6, 28, 38, .55) 45%, rgba(6, 28, 38, .78) 100%),
+    url("../img/consultorio.webp") center 45% / cover no-repeat,
+    var(--teal-900);
+}
+.hero h1 span { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -.01em; font-size: 1.12em; line-height: 1.02; margin-top: .08em; }
+.section-head h2 em, .band h2 em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -.005em; font-size: 1.08em; color: var(--teal-700); }
+.band h2 em { color: var(--mint-200); }
+/* Las etiquetas de la portada pasan a una línea discreta */
+.hero-chips { gap: 6px 22px; margin-top: clamp(2.5rem, 2rem + 2.5vw, 4rem); }
+.hero-chip { padding: 0; background: none; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; color: rgba(255,255,255,.82); font-weight: 500; }
+.hero-chip svg { width: 16px; height: 16px; }
+/* Frase de la profesional destacada en serif */
+.pro-card.is-featured .pro-quote { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: clamp(1.35rem, 1.1rem + .8vw, 1.7rem); line-height: 1.35; color: var(--ink); }

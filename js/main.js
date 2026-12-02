@@ -186,7 +186,7 @@
       var h = document.getElementById("equipo-titulo");
       var eb = document.querySelector("[data-equipo-eyebrow]");
       var bj = document.querySelector("[data-equipo-bajada]");
-      if (h) h.textContent = "Conoce a quién te acompaña";
+      if (h) h.innerHTML = "Conoce a quién <em>te acompaña.</em>";
       if (eb) eb.textContent = "Tu psicóloga";
       if (bj) bj.textContent = "Conoce su enfoque y cómo trabaja antes de dar el primer paso.";
     }
